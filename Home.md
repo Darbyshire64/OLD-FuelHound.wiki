@@ -1,0 +1,1 @@
+Welcome to the FuelHound wiki! A Terminal Applet To Search For The Cheapest Fuel Prices Across The UK. A Web Version is in development and ready to be merged by the 25 Jan. The Webversion Suplied to github wioll be  a fic Data Sourced From https://www.gov.uk/guidance/access-fuel-price-data#contents. Currently in a DO NOT Use State. The Code Is Not in a prodution ready enviroment.
